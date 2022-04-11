@@ -1,4 +1,4 @@
-## Welcome to the pybox wiki!
+Welcome to the pybox wiki!
 
 
 
