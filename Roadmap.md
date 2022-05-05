@@ -1,6 +1,8 @@
 # Future
 
-- [ ] Add AsyncIo 
+- [x] Add AsyncIo 
+- [ ] Add Zlib downloader
+
 
 
 
